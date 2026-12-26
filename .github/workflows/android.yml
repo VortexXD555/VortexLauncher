@@ -34,35 +34,19 @@ jobs:
           cd app_pojavlauncher/libs
           curl -fL -o ltw-release.aar https://github.com/PojavLauncherTeam/LTW/releases/latest/download/ltw-release.aar
 
-      - name: Get JRE 8
-        uses: dawidd6/action-download-artifact@v9
-        with:
-          workflow: build.yml
-          path: app_pojavlauncher/src/main/assets/components/jre
-          workflow_conclusion: success
-          repo: PojavLauncherTeam/android-openjdk-build-multiarch
-          branch: buildjre8
-          name: jre8-pojav
-
-      - name: Get JRE17
-        uses: dawidd6/action-download-artifact@v9
-        with:
-          workflow: build.yml
-          path: app_pojavlauncher/src/main/assets/components/jre-new
-          workflow_conclusion: success
-          repo: PojavLauncherTeam/android-openjdk-build-multiarch
-          branch: buildjre17-21
-          name: jre17-pojav
-
-      - name: Get JRE21
-        uses: dawidd6/action-download-artifact@v9
-        with:
-          workflow: build.yml
-          path: app_pojavlauncher/src/main/assets/components/jre-21
-          workflow_conclusion: success
-          repo: PojavLauncherTeam/android-openjdk-build-multiarch
-          branch: buildjre17-21
-          name: jre21-pojav
+      - name: Get JREs (8, 17, 21) from official gladiolus release
+        run: |
+          curl -fL -o /tmp/pojav-ref.apk https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/gladiolus/PojavLauncher.apk
+          mkdir -p /tmp/pojav-extract app_pojavlauncher/src/main/assets/components
+          unzip -q -o /tmp/pojav-ref.apk "assets/components/jre/*" "assets/components/jre-new/*" "assets/components/jre-21/*" -d /tmp/pojav-extract || true
+          for d in jre jre-new jre-21; do
+            if [ -d "/tmp/pojav-extract/assets/components/$d" ]; then
+              cp -r "/tmp/pojav-extract/assets/components/$d" "app_pojavlauncher/src/main/assets/components/"
+              echo "Extracted $d:"
+              ls -lh "app_pojavlauncher/src/main/assets/components/$d"
+            fi
+          done
+          rm -rf /tmp/pojav-ref.apk /tmp/pojav-extract
 
       - uses: gradle/actions/setup-gradle@v4
         with:
@@ -96,9 +80,9 @@ jobs:
 
       - name: Build APK without runtime
         run: |
-          rm -r app_pojavlauncher/src/main/assets/components/jre
-          rm -r app_pojavlauncher/src/main/assets/components/jre-new
-          rm -r app_pojavlauncher/src/main/assets/components/jre-21
+          rm -rf app_pojavlauncher/src/main/assets/components/jre
+          rm -rf app_pojavlauncher/src/main/assets/components/jre-new
+          rm -rf app_pojavlauncher/src/main/assets/components/jre-21
           gradle assembleDebug
           mv app_pojavlauncher/build/outputs/apk/debug/app_pojavlauncher-debug.apk out/VortexLauncher-debug-noruntime.apk
       - name: Gen md5sums
