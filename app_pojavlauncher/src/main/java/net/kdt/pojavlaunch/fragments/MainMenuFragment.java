@@ -46,9 +46,21 @@ public class MainMenuFragment extends Fragment {
         Button mShareLogsButton = view.findViewById(R.id.share_logs_button);
         Button mOpenDirectoryButton = view.findViewById(R.id.open_files_button);
 
+        View mModrinthCard = view.findViewById(R.id.modrinth_browser_card);
+        View mSkinCard = view.findViewById(R.id.skin_browser_card);
+
         ImageButton mEditProfileButton = view.findViewById(R.id.edit_profile_button);
         Button mPlayButton = view.findViewById(R.id.play_button);
         mVersionSpinner = view.findViewById(R.id.mc_version_spinner);
+
+        if (mModrinthCard != null) {
+            mModrinthCard.setOnClickListener(v ->
+                    Tools.swapFragment(requireActivity(), ModrinthBrowserFragment.class, ModrinthBrowserFragment.TAG, null));
+        }
+        if (mSkinCard != null) {
+            mSkinCard.setOnClickListener(v ->
+                    Tools.swapFragment(requireActivity(), SkinBrowserFragment.class, SkinBrowserFragment.TAG, null));
+        }
 
         mNewsButton.setOnClickListener(v -> Tools.openURL(requireActivity(), Tools.URL_HOME));
         mDiscordButton.setOnClickListener(v -> Tools.openURL(requireActivity(), getString(R.string.discord_invite)));

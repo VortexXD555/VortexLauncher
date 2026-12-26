@@ -3,13 +3,24 @@
     <color name="control_button_color">#4CC4C4C4</color>
     <color name="control_button_pressed_color">#4D000000</color>
 
-    <color name="minebutton_color">#57CC33</color>
-    <color name="background_app">#181818</color>
+    <color name="minebutton_color">#1EA7FF</color>
+    <color name="background_app">#0A101E</color>
     <color name="divider">@color/background_overlay</color>
-    <color name="background_overlay">#464646</color>
-    <color name="background_status_bar">#242424</color>
-    <color name="background_bottom_bar">#232323</color>
+    <color name="background_overlay">#263B63</color>
+    <color name="background_status_bar">#101829</color>
+    <color name="background_bottom_bar">#101829</color>
 
     <color name="primary_text">#FFFFFF</color>
     <color name="secondary_text">#B2B2B2</color>
+
+    <!-- Vortex Launcher accent theme -->
+    <color name="vortex_primary">#1EA7FF</color>
+    <color name="vortex_primary_dark">#0D6EFD</color>
+    <color name="vortex_accent_cyan">#42E8FF</color>
+    <color name="vortex_surface">#101829</color>
+    <color name="vortex_card">#162138</color>
+    <color name="vortex_card_stroke">#263B63</color>
+    <color name="vortex_chip_bg">#1B2A48</color>
+    <color name="vortex_chip_selected">#1EA7FF</color>
+    <color name="vortex_bg_deep">#0A101E</color>
 </resources>

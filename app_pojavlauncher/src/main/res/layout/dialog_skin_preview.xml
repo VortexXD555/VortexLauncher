@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/vortex_surface"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/skin_preview_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <FrameLayout
+        android:layout_width="180dp"
+        android:layout_height="190dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/vortex_banner_bg">
+
+        <ImageView
+            android:id="@+id/skin_preview_body"
+            android:layout_width="140dp"
+            android:layout_height="170dp"
+            android:layout_gravity="center"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_vortex_skin" />
+
+        <ProgressBar
+            android:id="@+id/skin_preview_loading"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center"
+            android:indeterminateTint="@color/vortex_primary" />
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text="@string/skin_official_note"
+        android:textColor="#9BB4D8"
+        android:textSize="11sp" />
+
+    <Button
+        android:id="@+id/skin_preview_save_btn"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/vortex_btn_primary_bg"
+        android:text="@string/skin_download_save"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/skin_preview_gallery_btn"
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/vortex_btn_secondary_bg"
+        android:text="@string/skin_save_gallery"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/skin_preview_web_btn"
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/vortex_btn_secondary_bg"
+        android:text="@string/skin_open_official"
+        android:textAllCaps="false"
+        android:textColor="@color/vortex_accent_cyan"
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/skin_preview_delete_btn"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:layout_marginTop="8dp"
+        android:background="@android:color/transparent"
+        android:text="@string/global_delete"
+        android:textAllCaps="false"
+        android:textColor="#FF6B6B"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+</LinearLayout>

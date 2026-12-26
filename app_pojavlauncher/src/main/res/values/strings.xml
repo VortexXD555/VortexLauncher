@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <!-- App name part -->
-    <string name="app_name">PojavLauncher (Minecraft: Java Edition for Android)</string>
-    <string name="app_short_name">PojavLauncher</string>
+    <string name="app_name">Vortex Launcher</string>
+    <string name="app_short_name">Vortex Launcher</string>
 
     <!-- Action bar part -->
 
@@ -22,7 +22,7 @@
     <string name="alerttitle_installmod">Select a mod installer</string>
 
     <!-- Error messages -->
-    <string name="error_fatal">PojavLauncher has unexpectedly crashed</string>
+    <string name="error_fatal">Vortex Launcher has unexpectedly crashed</string>
     <string name="error_no_version">No version!</string>
     <string name="error_show_more">Show more</string>
     <string name="error_show_less">Show less</string>
@@ -237,7 +237,7 @@
     <string name="color_default_hex" translatable="false">FFFF0000</string>
     <string name="notif_channel_name">General</string>
     <string name="notif_channel_id" translatable="false">channel_id</string>
-    <string name="lazy_service_default_title">Pojav Foreground Service</string>
+    <string name="lazy_service_default_title">Vortex Foreground Service</string>
     <string name="mcl_setting_veroption_installed">Installed</string>
     <string name="use_global_default">(Use global default)</string>
     <string name="default_control">Default controlmap</string>
@@ -267,7 +267,7 @@
     <string name="preference_gyro_sample_rate_title">Gyroscope sampling rate</string>
     <string name="preference_gyro_sample_rate_description">If you have performance issues with gyroscope controls, increase this.</string>
     <string name="microsoft_login_retry_later">Too many requests, please try again later.</string>
-    <string name="storage_required">PojavLauncher requires external storage to be attached. Please reconnect it and restart the app.</string>
+    <string name="storage_required">Vortex Launcher requires external storage to be attached. Please reconnect it and restart the app.</string>
     <string name="mcl_setting_title_buttonallcaps">Only use capital letters in button labels</string>
     <string name="mcl_setting_subtitle_buttonallcaps">Disable this if you want to use lowercase letters in your controls.</string>
     <string name="create_profile">Create new profile</string>
@@ -333,7 +333,7 @@
     <string name="modpack_download_downloading_mods">Downloading mods (%.2f MB / %.2f MB)</string>
     <string name="modpack_download_downloading_mods_fc">Downloading mods (File %d out of %d)</string>
     <string name="modpack_download_applying_overrides">Applying overrides (%d/%d)</string>
-    <string name="modpack_install_notification_title">Pojav Modpack Installer</string>
+    <string name="modpack_install_notification_title">Vortex Modpack Installer</string>
     <string name="modpack_install_notification_success">Click here to finish modpack installation</string>
     <string name="modpack_install_notification_data_not_available">Failed to download mod loader information</string>
     <string name="modpack_install_modloader_download_failed">Failed to download the mod loader files</string>
@@ -365,7 +365,7 @@
     <string name="preference_category_miscellaneous">Miscellaneous settings</string>
     <string name="preference_category_video">Video settings</string>
     <string name="notification_permission_dialog_title">Permission request</string>
-    <string name="notification_permission_dialog_text">PojavLauncher requires a permission to post notifications to prevent game/modpack downloads from stopping when you leave the app. Without this permission, Android may shut down your downloads when you put PojavLauncher in background mode.</string>
+    <string name="notification_permission_dialog_text">Vortex Launcher requires a permission to post notifications to prevent game/modpack downloads from stopping when you leave the app. Without this permission, Android may shut down your downloads when you put Vortex Launcher in background mode.</string>
     <string name="notification_permission_toast">You can always change your mind later by going into Settings</string>
     <string name="preference_ask_for_notification_title">Allow notifications</string>
     <string name="preference_ask_for_notification_description">Click to re-request the notification permission, required for game/modpack background downloads to work properly.</string>
@@ -431,4 +431,72 @@
     <string name="bta_installer_nightly_versions">Nightly BTA versions</string>
     <string name="newdl_extracting_native_libraries">Extracting native libraries (%d/%d)</string>
     <string name="toast_not_available_demo">This is not available in demo mode</string>
+
+    <!-- Vortex Launcher Branding & Browsers -->
+    <string name="vortex_brand_tagline">Minecraft: Java Edition</string>
+    <string name="vortex_menu_modrinth">Modrinth Browser</string>
+    <string name="vortex_menu_modrinth_sub">Mods, Shaders, Packs, Modpacks &amp; Worlds</string>
+    <string name="vortex_menu_skins">Skin Browser</string>
+    <string name="vortex_menu_skins_sub">Search, Preview, Download &amp; Import Skins</string>
+
+    <!-- Modrinth Browser -->
+    <string name="modrinth_browser_title">Modrinth Browser</string>
+    <string name="modrinth_search_hint">Search Modrinth…</string>
+    <string name="modrinth_tab_mods">Mods</string>
+    <string name="modrinth_tab_shaders">Shaders</string>
+    <string name="modrinth_tab_resourcepacks">Packs</string>
+    <string name="modrinth_tab_modpacks">Modpacks</string>
+    <string name="modrinth_tab_datapacks">Datapacks</string>
+    <string name="modrinth_tab_worlds">Worlds</string>
+    <string name="modrinth_filter_version">MC Version</string>
+    <string name="modrinth_filter_any_version">Any Version</string>
+    <string name="modrinth_sort_relevance">Relevance</string>
+    <string name="modrinth_sort_downloads">Downloads</string>
+    <string name="modrinth_sort_follows">Popular</string>
+    <string name="modrinth_sort_newest">Newest</string>
+    <string name="modrinth_sort_updated">Updated</string>
+    <string name="modrinth_loading">Loading from Modrinth…</string>
+    <string name="modrinth_no_results">No projects found on Modrinth</string>
+    <string name="modrinth_error">Failed to load from Modrinth. Check internet connection.</string>
+    <string name="modrinth_retry">Retry</string>
+    <string name="modrinth_select_version">Select version to install</string>
+    <string name="modrinth_loading_versions">Loading versions…</string>
+    <string name="modrinth_no_versions">No compatible versions found</string>
+    <string name="modrinth_downloading">Downloading %s…</string>
+    <string name="modrinth_installed_to">Installed %1$s to %2$s</string>
+    <string name="modrinth_install_failed">Failed to install: %s</string>
+    <string name="modrinth_import_world">Import World (.zip)</string>
+    <string name="modrinth_world_info">Modrinth does not host standalone world files directly. Import any downloaded world .zip into your saves folder, or browse world-gen Datapacks &amp; Mods below!</string>
+    <string name="modrinth_world_imported">World imported to saves/%s</string>
+    <string name="modrinth_world_import_failed">Failed to import world zip: %s</string>
+    <string name="modrinth_datapack_target">Install Datapack to</string>
+    <string name="modrinth_datapack_global">Global datapacks folder</string>
+    <string name="modrinth_install_modpack_profile">Install Modpack Profile</string>
+    <string name="modrinth_modpack_hint">Modpacks create a new profile with the required mod loader automatically.</string>
+    <string name="modrinth_modpack_installed">Modpack installed! Finishing setup…</string>
+    <string name="modrinth_open_modrinth_web">Open modrinth.com</string>
+    <string name="modrinth_active_profile">Target: %s</string>
+
+    <!-- Skin Browser -->
+    <string name="skin_browser_title">Skin Browser</string>
+    <string name="skin_search_hint">Search Minecraft username…</string>
+    <string name="skin_search_btn">Search</string>
+    <string name="skin_tab_browse">Browse Skins</string>
+    <string name="skin_tab_saved">Saved Skins</string>
+    <string name="skin_import_png">Import PNG</string>
+    <string name="skin_download_save">Save Skin</string>
+    <string name="skin_save_gallery">Save to Gallery</string>
+    <string name="skin_open_official">Apply on Minecraft.net</string>
+    <string name="skin_saved_to">Saved skin to %s</string>
+    <string name="skin_saved_gallery">Skin saved to Pictures/VortexLauncher</string>
+    <string name="skin_save_failed">Failed to save skin: %s</string>
+    <string name="skin_invalid_username">Enter a valid Minecraft username (3–16 chars)</string>
+    <string name="skin_no_saved">No saved skins yet. Search or import a .png skin!</string>
+    <string name="skin_deleted">Deleted skin %s</string>
+    <string name="skin_delete_confirm">Delete skin %s?</string>
+    <string name="skin_preview_title">Skin Preview</string>
+    <string name="skin_loading">Loading skin…</string>
+    <string name="skin_load_failed">Could not load skin for %s</string>
+    <string name="skin_official_note">Online skin uploads require signing in on Minecraft.net. You can save this PNG or apply it directly there!</string>
+    <string name="skin_featured_label">Featured Skins</string>
 </resources>

@@ -30,9 +30,9 @@ jobs:
 
       - name: Get LTW
         run: |
-          apt update && apt install wget
+          mkdir -p app_pojavlauncher/libs
           cd app_pojavlauncher/libs
-          wget https://github.com/PojavLauncherTeam/LTW/releases/latest/download/ltw-release.aar
+          curl -fL -o ltw-release.aar https://github.com/PojavLauncherTeam/LTW/releases/latest/download/ltw-release.aar
 
       - name: Get JRE 8
         uses: dawidd6/action-download-artifact@v9
@@ -92,7 +92,7 @@ jobs:
         run: |
           # Build the launcher
           gradle :app_pojavlauncher:assembleDebug
-          mv app_pojavlauncher/build/outputs/apk/debug/app_pojavlauncher-debug.apk out/app-debug.apk
+          mv app_pojavlauncher/build/outputs/apk/debug/app_pojavlauncher-debug.apk out/VortexLauncher-debug.apk
 
       - name: Build APK without runtime
         run: |
@@ -100,19 +100,20 @@ jobs:
           rm -r app_pojavlauncher/src/main/assets/components/jre-new
           rm -r app_pojavlauncher/src/main/assets/components/jre-21
           gradle assembleDebug
-          mv app_pojavlauncher/build/outputs/apk/debug/app_pojavlauncher-debug.apk out/app-debug-noruntime.apk
+          mv app_pojavlauncher/build/outputs/apk/debug/app_pojavlauncher-debug.apk out/VortexLauncher-debug-noruntime.apk
       - name: Gen md5sums
         run: |
-          md5sum out/app-debug.apk > out/app-debug.md5
-          md5sum out/app-debug-noruntime.apk > out/app-debug-noruntime.md5
+          md5sum out/VortexLauncher-debug.apk > out/VortexLauncher-debug.md5
+          md5sum out/VortexLauncher-debug-noruntime.apk > out/VortexLauncher-debug-noruntime.md5
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: app-debug
-          path: out/app-debug.*
+          name: VortexLauncher-debug
+          path: out/VortexLauncher-debug.*
 
       - name: Upload AAB
+        if: github.repository_owner == 'PojavLauncherTeam' && github.ref_name == 'v3_openjdk'
         uses: actions/upload-artifact@v4
         with:
           name: app-release-aab
@@ -132,6 +133,6 @@ jobs:
       - name: Upload APK (without runtime)
         uses: actions/upload-artifact@v4
         with:
-          name: app-debug-noruntime
-          path: out/app-debug-noruntime.*
+          name: VortexLauncher-debug-noruntime
+          path: out/VortexLauncher-debug-noruntime.*
 
